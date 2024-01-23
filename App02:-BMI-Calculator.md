@@ -71,10 +71,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
 ### Black Box **OR** Unit Tests 
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| Test No | Proposed Test        | Data Entered                        | Expected Result | Actual Result | Comments |
+|:-------:|----------------------|------------------------------------|------------------|---------------|----------|
+| 01      | Underweight min      | height = 1.625, weight = 45.5       | BMI = 17.23      |               |          |
+| 02      | Underweight max      | height = 1.625, weight = 47.1       | BMI = 17.84      |               |          |
+| 03      | Normal weight        | height = 1.75, weight = 60.0        | BMI = 19.59      |               |          |
+| 04      | Overweight           | height = 1.80, weight = 70.0        | BMI = 21.60      |               |          |
+| 05      | Normal weight        | height = 1.65, weight = 55.0        | BMI = 20.20      |               |          |
+| 06      | Obese                 | height = 1.70, weight = 80.0        | BMI = 27.68      |               |          |
+| 07      | Underweight          | height = 1.55, weight = 50.0        | BMI = 20.81      |               |          |
+| 08      | Overweight           | height = 1.90, weight = 85.0        | BMI = 23.55      |               |          |
+| 09      | Overweight           | height = 1.60, weight = 65.0        | BMI = 25.39      |               |          |
+| 10      | Overweight           | height = 1.85, weight = 75.0        | BMI = 21.91      |               |          |
+| 11      | Normal weight        | height = 1.68, weight = 58.0        | BMI = 20.55      |               |          |
+| 12      | Obese                 | height = 1.95, weight = 90.0        | BMI = 23.67      |               |          |
+| 13      | Underweight min      | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42  |               |          |
+| 14      | Underweight max      | stones = 8, pounds = 0, feet = 6, inches = 0 | BMI = 15.19  |               |          |
+| 15      | Normal weight        | stones = 10, pounds = 5, feet = 5, inches = 10 | BMI = 20.80 |               |          |
+| 16      | Overweight           | stones = 12, pounds = 8, feet = 6, inches = 2 | BMI = 22.59 |               |          |
+| 17      | Obese                 | stones = 14, pounds = 0, feet = 5, inches = 5 | BMI = 32.61 |               |          |
+| 18      | Underweight          | stones = 9, pounds = 12, feet = 5, inches = 11 | BMI = 19.24 |               |          |
+| 19      | Overweight           | stones = 11, pounds = 5, feet = 6, inches = 3 | BMI = 19.87 |               |          |
+| 20      | Obese                 | stones = 13, pounds = 9, feet = 5, inches = 9 | BMI = 28.20 |               |          |
+| 21      | Underweight          | stones = 8, pounds = 14, feet = 5, inches = 6 | BMI = 20.33 |               |          |
+| 22      | Obese                 | stones = 15, pounds = 3, feet = 6, inches = 0 | BMI = 28.88 |               |          |
+| 23      | Normal weight        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 |               |          |
+| 24      | Obese                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 |               |          |
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
