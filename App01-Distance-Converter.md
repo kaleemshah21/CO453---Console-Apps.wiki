@@ -96,6 +96,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
+![Unit Testing](https://github.com/kaleemshah21/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test-Screenshot-InvalidEntry.jpg)
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
