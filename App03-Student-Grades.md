@@ -34,15 +34,9 @@ The first version of this application will allow a tutor to enter a single mark 
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 
-![App03](
-!(https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/05c782b1-de4d-4dd6-aebb-d6021ba44ff5)
-)
-![App03](
-!(https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/3fd641fd-cd2c-4d96-ba51-f435d135bbf4)
-)
-![App03](
-!(https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/657f5eb4-dea5-4f6d-8e1e-1f5c42e3e65a)
-)
+![App03](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/05c782b1-de4d-4dd6-aebb-d6021ba44ff5)
+![App03](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/3fd641fd-cd2c-4d96-ba51-f435d135bbf4)
+![App03](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/657f5eb4-dea5-4f6d-8e1e-1f5c42e3e65a)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
