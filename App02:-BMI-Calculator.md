@@ -101,7 +101,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 24      | Obese                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
 
 next 24 tests, these test the bounds of all classes
-the tests below were allowed tolerance because my calculator calculates to 2dp
+the tests below are to 2dp because my calculator calculates more accurately, e.g. if bmi is 17 then my calculator might give 17.23
 
 | Test Number | Proposed Test | Data Entered             | Expected Result | Actual Result | Comments  |
 |-------------|---------------|--------------------------|-----------------|---------------|-----------|
