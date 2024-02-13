@@ -106,17 +106,17 @@ the tests below were allowed tolerance because my calculator calculates to 2dp
 | Test Number | Proposed Test | Data Entered             | Expected Result | Actual Result | Comments  |
 |-------------|---------------|--------------------------|-----------------|---------------|-----------|
 | 1           | Underweight   | Metres: 1.625, Kilos: 45.5 | 17.23           | 17.23         | OK        |
-| 2           | Underweight   | Metres: 1.625, Kilos: 47.1 | 18.00           | 18.00         | OK        |
-| 3           | Normal   | Metres: 1.625, Kilos: 50.0 | 18.00           | 18.00         | OK        |
-| 4           | Normal        | Metres: 1.625, Kilos: 65.9 | 24.00           | 24.00         | OK        |
-| 5           | Overweight    | Metres: 1.625, Kilos: 68.2 | 25.00           | 25.00         | OK        |
-| 6           | overweight | Metres: 1.625, Kilos: 77.3 | 29.00           | 29.00         | OK        |
-| 7           | Obese Class I | Metres: 1.625, Kilos: 79.5 | 30.00           | 30.00         | OK        |
-| 8           | Obese Class I| Metres: 1.625, Kilos: 90.9 | 34.00           | 34.00         | OK        |
-| 9           | Obese Class II| Metres: 1.625, Kilos: 93.2 | 35.00           | 35.00         | OK        |
-| 10          | Obese Class II| Metres: 1.625, Kilos: 104.3| 40.00           | 40.00         | OK        |
-| 11          | Obese Class III| Metres: 1.625, Kilos: 108.9| 41.00           | 41.00         | OK        |
-| 12          | Obese Class III| Metres: 1.625, Kilos: 200| 76.00           | 76.00         | OK        |
+| 2           | Underweight   | Metres: 1.625, Kilos: 47.1 | 17.84           | 17.84         | OK        |
+| 3           | Normal   | Metres: 1.625, Kilos: 50.0 | 18.93           | 18.93         | OK        |
+| 4           | Normal        | Metres: 1.625, Kilos: 65.9 | 24.96           | 24.96         | OK        |
+| 5           | Overweight    | Metres: 1.625, Kilos: 68.2 | 25.83           | 25.83         | OK        |
+| 6           | overweight | Metres: 1.625, Kilos: 77.3 | 29.27           | 29.27         | OK        |
+| 7           | Obese Class I | Metres: 1.625, Kilos: 79.5 | 30.11           | 30.11         | OK        |
+| 8           | Obese Class I| Metres: 1.625, Kilos: 90.9 | 34.42           | 34.42         | OK        |
+| 9           | Obese Class II| Metres: 1.625, Kilos: 93.2 | 35.29           | 35.29         | OK        |
+| 10          | Obese Class II| Metres: 1.625, Kilos: 104.3| 39.50           | 39.50         | OK        |
+| 11          | Obese Class III| Metres: 1.625, Kilos: 108.9| 41.24           | 41.24         | OK        |
+| 12          | Obese Class III| Metres: 1.625, Kilos: 200| 75.74          | 75.74         | OK        |
 | 13          | Underweight   | Stones: 7, Pounds: 2, Feet: 5, Inches: 3 | 17.23 | 17.23         | OK        |
 | 14          | Underweight   | Stones: 7, Pounds: 5, Feet: 5, Inches: 3 | 18.03 | 18.03         | OK        |
 | 15          | Normal   | Stones: 7, Pounds: 10, Feet: 5, Inches: 3 | 18.73 | 18.73         | OK        |
