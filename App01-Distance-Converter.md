@@ -38,8 +38,8 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![brave_txSdZo0Tv5](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/be4ead69-0745-4baf-a9aa-ea77e7dfc70d)
+
 ### Class Diagram
 ![devenv_4irmqOBuFG](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/aecb1508-1b1c-476d-86d2-e2d36458c05d)
 
