@@ -35,13 +35,13 @@ The first version of this application will allow a tutor to enter a single mark 
 
 
 ![App03](
-![VsDebugConsole_lCrYQLLb5P](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/05c782b1-de4d-4dd6-aebb-d6021ba44ff5)
+!(https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/05c782b1-de4d-4dd6-aebb-d6021ba44ff5)
 )
 ![App03](
-![VsDebugConsole_zDXZ5pC5Ts](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/3fd641fd-cd2c-4d96-ba51-f435d135bbf4)
+!(https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/3fd641fd-cd2c-4d96-ba51-f435d135bbf4)
 )
 ![App03](
-![VsDebugConsole_XhpIkroh8Z](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/657f5eb4-dea5-4f6d-8e1e-1f5c42e3e65a)
+!(https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/657f5eb4-dea5-4f6d-8e1e-1f5c42e3e65a)
 )
 
 ### Results of Unit Testing
