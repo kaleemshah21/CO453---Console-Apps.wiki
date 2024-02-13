@@ -100,7 +100,38 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 23      | Normal weight        | stones = 10, pounds = 0, feet = 5, inches = 3 | BMI = 24.80 | 24.80         | OK       |
 | 24      | Obese                 | stones = 16, pounds = 6, feet = 6, inches = 6 | BMI = 26.58 | 26.58         | OK       |
 
+next 24 tests, these test the bounds of all classes
 
+| Test Number | Proposed Test | Data Entered             | Expected Result | Actual Result | Comments  |
+|-------------|---------------|--------------------------|-----------------|---------------|-----------|
+| 1           | Underweight   | Metres: 1.625, Kilos: 45.5 | 17.23           | 17.23         | OK        |
+| 2           | Underweight   | Metres: 1.625, Kilos: 47.1 | 18.00           | 18.00         | OK        |
+| 3           | Underweight   | Metres: 1.625, Kilos: 50.0 | 18.00           | 18.00         | OK        |
+| 4           | Normal        | Metres: 1.625, Kilos: 65.9 | 24.00           | 24.00         | OK        |
+| 5           | Overweight    | Metres: 1.625, Kilos: 68.2 | 25.00           | 25.00         | OK        |
+| 6           | Obese Class I | Metres: 1.625, Kilos: 77.3 | 29.00           | 29.00         | OK        |
+| 7           | Obese Class I | Metres: 1.625, Kilos: 79.5 | 30.00           | 30.00         | OK        |
+| 8           | Obese Class II| Metres: 1.625, Kilos: 90.9 | 34.00           | 34.00         | OK        |
+| 9           | Obese Class II| Metres: 1.625, Kilos: 93.2 | 35.00           | 35.00         | OK        |
+| 10          | Obese Class III| Metres: 1.625, Kilos: 104.3| 40.00           | 40.00         | OK        |
+| 11          | Obese Class III| Metres: 1.625, Kilos: 108.9| 41.00           | 41.00         | OK        |
+| 12          | Underweight   | Stones: 7, Pounds: 2, Feet: 5, Inches: 3 | 17.23 | 17.23         | OK        |
+| 13          | Underweight   | Stones: 7, Pounds: 5, Feet: 5, Inches: 3 | 18.03 | 18.03         | OK        |
+| 14          | Underweight   | Stones: 7, Pounds: 10, Feet: 5, Inches: 3 | 18.73 | 18.73         | OK        |
+| 15          | Normal        | Stones: 10, Pounds: 6, Feet: 5, Inches: 3 | 25.86 | 25.86         | OK        |
+| 16          | Overweight    | Stones: 11, Pounds: 2, Feet: 5, Inches: 3 | 27.63 | 27.63         | OK        |
+| 17          | Obese Class I | Stones: 12, Pounds: 3, Feet: 5, Inches: 3 | 30.29 | 30.29         | OK        |
+| 18          | Obese Class I | Stones: 12, Pounds: 7, Feet: 5, Inches: 3 | 31.00 | 31.00         | OK        |
+| 19          | Obese Class II| Stones: 12, Pounds: 13, Feet: 5, Inches: 3| 32.06 | 32.06         | OK        |
+| 20          | Obese Class II| Stones: 13, Pounds: 1, Feet: 5, Inches: 3 | 32.42 | 32.42         | OK        |
+| 21          | Obese Class III| Stones: 14, Pounds: 11, Feet: 5, Inches: 3| 36.67 | 36.67         | OK        |
+| 22          | Obese Class III| Stones: 15, Pounds: 6, Feet: 5, Inches: 3 | 38.26 | 38.26         | OK        |
+| 23          | Underweight   | Stones: 6, Pounds: 6, Feet: 5, Inches: 3 | 15.94 | 15.94         | OK        |
+| 24          | Underweight   | Stones: 6, Pounds: 6, Feet: 5, Inches: 3 | 15.94 | 15.94         | OK        |
+
+![Tests](
+![Screenshot 2024-02-13 141903](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/75f5e6a3-a8b7-4583-abbc-41c4757c4357)
+)
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
