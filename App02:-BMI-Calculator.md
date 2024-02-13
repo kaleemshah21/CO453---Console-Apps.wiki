@@ -118,15 +118,15 @@ next 24 tests, these test the bounds of all classes
 | 12          | Obese Class III| Metres: 1.625, Kilos: 200| 76.00           | 76.00         | OK        |
 | 13          | Underweight   | Stones: 7, Pounds: 2, Feet: 5, Inches: 3 | 17.23 | 17.23         | OK        |
 | 14          | Underweight   | Stones: 7, Pounds: 5, Feet: 5, Inches: 3 | 18.03 | 18.03         | OK        |
-| 15          | Underweight   | Stones: 7, Pounds: 10, Feet: 5, Inches: 3 | 18.73 | 18.73         | OK        |
-| 16          | Normal        | Stones: 10, Pounds: 6, Feet: 5, Inches: 3 | 25.86 | 25.86         | OK        |
+| 15          | Normal   | Stones: 7, Pounds: 10, Feet: 5, Inches: 3 | 18.73 | 18.73         | OK        |
+| 16          | overweight        | Stones: 10, Pounds: 6, Feet: 5, Inches: 3 | 25.86 | 25.86         | OK        |
 | 17          | Overweight    | Stones: 11, Pounds: 2, Feet: 5, Inches: 3 | 27.63 | 27.63         | OK        |
 | 18          | Obese Class I | Stones: 12, Pounds: 3, Feet: 5, Inches: 3 | 30.29 | 30.29         | OK        |
 | 19          | Obese Class I | Stones: 12, Pounds: 7, Feet: 5, Inches: 3 | 31.00 | 31.00         | OK        |
-| 20          | Obese Class II| Stones: 12, Pounds: 13, Feet: 5, Inches: 3| 32.06 | 32.06         | OK        |
-| 21          | Obese Class II| Stones: 13, Pounds: 1, Feet: 5, Inches: 3 | 32.42 | 32.42         | OK        |
-| 22          | Obese Class III| Stones: 14, Pounds: 11, Feet: 5, Inches: 3| 36.67 | 36.67         | OK        |
-| 23          | Obese Class III| Stones: 15, Pounds: 6, Feet: 5, Inches: 3 | 38.26 | 38.26         | OK        |
+| 20          | Obese Class I| Stones: 12, Pounds: 13, Feet: 5, Inches: 3| 32.06 | 32.06         | OK        |
+| 21          | Obese Class I| Stones: 13, Pounds: 1, Feet: 5, Inches: 3 | 32.42 | 32.42         | OK        |
+| 22          | Obese Class II| Stones: 14, Pounds: 11, Feet: 5, Inches: 3| 36.67 | 36.67         | OK        |
+| 23          | Obese Class II| Stones: 15, Pounds: 6, Feet: 5, Inches: 3 | 38.26 | 38.26         | OK        |
 | 24          | Underweight   | Stones: 6, Pounds: 6, Feet: 5, Inches: 3 | 15.94 | 15.94         | OK        |
 
 
