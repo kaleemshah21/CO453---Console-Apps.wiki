@@ -27,7 +27,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-https://i.imgur.com/n3kDwio.png
+![devenv_YpoLsocGUp](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/deabe96f-e7ad-4b35-a1a6-3ac501f6b57a)
+
 ## Testing
 
 ### Console Screen Shot
