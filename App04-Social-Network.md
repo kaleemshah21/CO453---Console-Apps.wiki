@@ -34,7 +34,8 @@ The user can:-
 ## Design
 ### UML: Use Case Diagram 
 *to be replaced by the student*      
-[Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
+![brave_96fH1mCJcW](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/1290d272-6321-4ba2-88d0-21c1bb4f0bf4)
+
 
 ### UML: Class Diagram
 *to be replaced by the student*      
