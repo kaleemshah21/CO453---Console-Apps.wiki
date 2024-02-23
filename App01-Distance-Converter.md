@@ -102,8 +102,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. not all units are available, there are only 3 units.
+2. the program doesn't provide any rounding options for the user.
+3. an improvement would be a conversion history for a better user experience
+4. custom conversion units would be good to allow users to define their own custom unit conversions
+5. once you have entered a unit, you cant go back and change it, you will have to start the app again
