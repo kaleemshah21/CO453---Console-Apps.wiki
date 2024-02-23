@@ -146,8 +146,8 @@ the tests below are to 2dp because my calculator calculates more accurately, e.g
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. graphical visualisation to help users track their progress
+2. allow the user to define custom BMI categories to help with specific health guidelines to make the experience more personalised
+3. goal setting to allow users to enter their goals and keep track
+4. user profiles to allow different users to create profiles to save their measurements over time.
+5. real time calculation on the web app, so if the user types part of a number it calculates as they type
