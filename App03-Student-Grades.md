@@ -53,6 +53,7 @@ The first version of this application will allow a tutor to enter a single mark 
 |    5     |Entering a Mark for a student| 120 |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
 |    6     |Entering a Mark for a student| 66% |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
 
+![Screenshot 2024-03-01 100619](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/77a4eb1e-ce79-4fa1-bcd1-76f0e92b38e2)
 
 
 
