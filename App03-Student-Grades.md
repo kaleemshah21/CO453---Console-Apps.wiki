@@ -49,12 +49,10 @@ The first version of this application will allow a tutor to enter a single mark 
 |    1     |Entering a Mark for a student| 0 |program should accept the value | program accepts the value|  Ok        |
 |    2     |Entering a Mark for a student| 50 |program should accept the value | program accepts the value|  Ok        |
 |    3     |Entering a Mark for a student| 100 |program should accept the value | program accepts the value|  Ok        |
-|    3     |Entering a Mark for a student| -20 |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
-|         |               |              |                  |               |          |
-|         |               |              |                  |               |          |
-|         |               |              |                  |               |          |
-|         |               |              |                  |               |          |
-|         |               |              |                  |               |          |
+|    4     |Entering a Mark for a student| -20 |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
+|    5     |Entering a Mark for a student| 120 |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
+|    6     |Entering a Mark for a student| 66% |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
+
 
 
 
