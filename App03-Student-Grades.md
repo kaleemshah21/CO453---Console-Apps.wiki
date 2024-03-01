@@ -46,7 +46,10 @@ The first version of this application will allow a tutor to enter a single mark 
 
 | Test NO | Proposed Test | Data Entered | Expected Result | Actual Result | COMMENTS |
 |---------|---------------|--------------|------------------|---------------|----------|
-|         |               |              |                  |               |          |
+|    1     |Entering a Mark for a student| 0 |program should accept the value | program accepts the value|  Ok        |
+|    2     |Entering a Mark for a student| 50 |program should accept the value | program accepts the value|  Ok        |
+|    3     |Entering a Mark for a student| 100 |program should accept the value | program accepts the value|  Ok        |
+|    3     |Entering a Mark for a student| -20 |program should not accept the value | program does not accept value and asks for re entry|  Ok        |
 |         |               |              |                  |               |          |
 |         |               |              |                  |               |          |
 |         |               |              |                  |               |          |
