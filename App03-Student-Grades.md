@@ -61,6 +61,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
+all in all I am very happy with how the program turned out, it adheres to all the  criteria that was initially set before development, however there are definitely ways in which it could be improved such as:
+
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
