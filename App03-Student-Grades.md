@@ -60,5 +60,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
+
+
 all in all I am very happy with how the program turned out, it adheres to all the  criteria that was initially set before development, however there are definitely ways in which it could be improved such as: adding a function to have individual student profiles within the application, allowing tutors to track and manage each student's academic progress, there could also be a grade prediction based on previous results and statistics to give a bit of an insight to the tutor. A parent portal would be good to allow parents to keep track of their students grades. It would also be better if the program allowed the tutor to change and edit the grade boundaries so that it can be used in any exam.
