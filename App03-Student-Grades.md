@@ -1,6 +1,4 @@
 # App03: Student Marks
-# **NEED TO ADD A FEATURE OF ADDING NAMES AND EDITING NAMES AND MARKS**
-# **DONE BLACKBOX AND UNIT TESTING**
 ## Description
 The first version of this application will allow a tutor to enter a single mark of each of a list of students and it will convert that mark into a grade.  The application will then be able to calculate simple statistics and also calculate and display a student grade profile.
 ## Basic Features
