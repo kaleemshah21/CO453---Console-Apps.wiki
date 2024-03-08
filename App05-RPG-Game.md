@@ -47,6 +47,7 @@ The game must be based on an Object-Oriented approach using at least three class
 
 ## Game Class Diagram 
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
+![Class Diagram](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/4740df8a-eb9b-47d1-8373-d5fb025c40b1)
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
