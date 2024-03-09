@@ -41,7 +41,8 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![brave_7tyrgkka3T](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/2c184349-4288-4628-82b7-2145a1a8b8b5)
+
 
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
