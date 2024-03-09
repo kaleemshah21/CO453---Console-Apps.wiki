@@ -45,7 +45,17 @@ The game must be based on an Object-Oriented approach using at least three class
 
 
 ## Use Case Descriptions 
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+| Use Case          | Description                                                                                                         |
+|-------------------|---------------------------------------------------------------------------------------------------------------------|
+| Start Game        | When the user clicks start game, the game draws all the sprites and the event loop starts, this is the start of the game.                                                     |
+| Win               | When the player defeats all the enemies in the world, and is still alive, the player has won.                      |
+| Lose              | When the player's health reaches 0, the player has lost.                                                            |
+| Game End          | When the player wins or loses, the appropriate text is displayed on screen (e.g., "You Win" or "You Lose") and the end screen is shown.                                        |
+| Restart Button    | When the player wins or loses and the end screen is shown, the restart button is also shown, which restarts the game.                                                         |
+| Player Health == 0| When the player gets hit by enemy bullets, the player's health reduces by 50%. If the player gets hit twice, they die. If the player comes into contact with the enemies, they immediately die. |
+| All Enemies Dead  | When the player shoots projectiles at the enemies and hits them, the enemies die. Once all enemies are dead, the condition is met.                                             |
+| Player Health > 0 | If the player's health is above 0, then they haven't lost, and the game still continues unless all enemies are dead.                                                           |
+
 
 ## Game Class Diagram 
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
