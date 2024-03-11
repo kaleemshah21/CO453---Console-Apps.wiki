@@ -101,9 +101,4 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ![Unit Testing](https://github.com/kaleemshah21/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test-Screenshot-InvalidEntry.jpg)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. not all units are available, there are only 3 units.
-2. the program doesn't provide any rounding options for the user.
-3. an improvement would be a conversion history for a better user experience
-4. custom conversion units would be good to allow users to define their own custom unit conversions
-5. once you have entered a unit, you cant go back and change it, you will have to start the app again
+In conclusion, all the required criteria have been met including the web version, however if I was given more time, a few improvement that I would have made would be: adding more available units to be converted such as inches, kilometers, yards, in order to give the user a wider choice of conversions, I would also have liked to provide the user with roundng options to give the user a more customisable experience. In addition, I think a conversion history would be great so that the user can refer to previous conversions without having to redo the conversion, Custom conversion units would also be a nice feature to add to allow the user to define a custom unit for conversion. I would finally also like to add a way to go back in the console app program if the user chose the wrong unit instead of having to start the conversion from scratch again.
