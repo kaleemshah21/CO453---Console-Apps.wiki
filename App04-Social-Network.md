@@ -66,10 +66,4 @@ The user can:-
 *NONE*
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
-
+The requirements for this app have been met and to a high standard, I overall feel like the program turned out very good, however I would have liked to add a few more features such as, rich text formatting to allow the users to add features such as bold, italics, bullet points etc to improve readability and to make posts look more visually appealing. I would also like to add emoji support as reactions to make posts more interactive for the users, I would have also liked to add comment deletion if the commenter or the poster wanted to remove a certain comment. I would also like to add a trending topic section which shows the posts with the most comments and likes. Finally I would also like to add notifications for post owners to be notified when someone likes or comments on their post.
