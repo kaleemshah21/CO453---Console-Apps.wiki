@@ -145,9 +145,4 @@ the tests below are to 2dp because my calculator calculates more accurately, e.g
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. graphical visualisation to help users track their progress
-2. allow the user to define custom BMI categories to help with specific health guidelines to make the experience more personalised
-3. goal setting to allow users to enter their goals and keep track
-4. user profiles to allow different users to create profiles to save their measurements over time.
-5. real time calculation on the web app, so if the user types part of a number it calculates as they type
+To conclude, the criteria that were initially set were met to a good standard, if I was given more time I would add the following features to improve upon the application: I would like to add graphical visualisation to help the users track their progress, I would also like to allow the users to define custom BMI categories to help meet their specific health guidelines and make the application more personalised. Goal setting would also be a great feature to allow users to enter their goals and keep track, I would also like to add profiles for different users and a saving feature to save their measurements over time to again track their performance. The final feature I would add is real time calculation on the web app so that if the user types part of a number it calculates as they type.
