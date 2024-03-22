@@ -78,8 +78,5 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+all in all, I have met all the requirements that were initially set, I am incredibly happy with the animations and sprites used as well as the enemy behavior, however if I was given an opportunity to do it again with more time, I would have liked to add procedural generation to ensure that the enemies and map was different each time to give a fresh feel to each attempt, I would also have liked to implement powerups and upgrades to make the game a bit more fun. Another feature I would have liked to add is different types of enemies with different attributes e.g. different speed and health to make the game more enticing. I would also like to add boss battles to make the game last a bit longer.
