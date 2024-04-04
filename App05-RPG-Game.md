@@ -94,6 +94,16 @@ Win:
 
 ![python_3YaQHJtu6p](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/807e40d4-86ad-4daa-9acd-8513eb022e68)
 
+Live Demo 
+Win:
+
+https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/7cb9cccb-1c0f-45e2-869a-f70cc3bbc459
+
+Lose:
+
+https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/f05a0468-9589-4959-acf6-d891db967a01
+
+
 
 
 
