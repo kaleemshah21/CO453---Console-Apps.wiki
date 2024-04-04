@@ -48,7 +48,6 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
 ![Screen Shot](https://github.com/kaleemshah21/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test.jpg)
 ### Screen Shot 2 
@@ -72,8 +71,6 @@ Screen shots showing that the outstanding features are working
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
 ![Unit Testing](https://github.com/kaleemshah21/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test-Screenshot-VSTest.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
