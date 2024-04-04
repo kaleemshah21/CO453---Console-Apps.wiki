@@ -71,16 +71,22 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Screen Shots
 *At least 4 screen shots Game start, middle and end
 Start:
+
 ![python_8E1QRaGLaH](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/a0ad72b0-c834-4783-9f28-e1e37af34da2)
 level 1:
+
 ![python_PNJQbdvyes](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/e0af3202-854d-4951-aeb9-9fc553d5e808)
 level 2:
+
 ![python_ip0jtL04xN](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/c1103e26-60bc-42b8-8abf-206b15dec70b)
 level 3:
+
 ![python_at7VIxNYXE](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/26850d51-681e-4124-923e-942530ce2a0d)
 game over:
+
 ![python_beXNULzeY8](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/86b726e7-8e97-4bba-b137-031c8e08244a)
 Win:
+
 ![python_3YaQHJtu6p](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/807e40d4-86ad-4daa-9acd-8513eb022e68)
 
 
