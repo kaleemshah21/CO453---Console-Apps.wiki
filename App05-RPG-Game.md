@@ -65,11 +65,8 @@ The game must be based on an Object-Oriented approach using at least three class
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 
 ## Screen Shots
-*At least 4 screen shots Game start, middle and end
 Start:
 
 ![python_8E1QRaGLaH](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/a0ad72b0-c834-4783-9f28-e1e37af34da2)
@@ -103,15 +100,7 @@ Lose:
 
 https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/f05a0468-9589-4959-acf6-d891db967a01
 
-
-
-
-
-*A live demonstration or video of winning the game*
-*A live demonstration or video example of loosing the game*
-
 # Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 
 all in all, I have met all the requirements that were initially set, I am incredibly happy with the animations and sprites used as well as the enemy behavior, however if I was given an opportunity to do it again with more time, I would have liked to add procedural generation to ensure that the enemies and map was different each time to give a fresh feel to each attempt, I would also have liked to implement powerups and upgrades to make the game a bit more fun. Another feature I would have liked to add is different types of enemies with different attributes e.g. different speed and health to make the game more enticing. I would also like to add boss battles to make the game last a bit longer.
 
