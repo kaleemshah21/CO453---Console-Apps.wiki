@@ -80,6 +80,9 @@ level 3:
 ![python_at7VIxNYXE](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/26850d51-681e-4124-923e-942530ce2a0d)
 game over:
 ![python_beXNULzeY8](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/86b726e7-8e97-4bba-b137-031c8e08244a)
+Win:
+![python_3YaQHJtu6p](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/807e40d4-86ad-4daa-9acd-8513eb022e68)
+
 
 
 
