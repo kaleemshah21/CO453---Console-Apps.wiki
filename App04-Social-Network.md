@@ -33,17 +33,15 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram 
-*to be replaced by the student*      
+ 
 ![brave_96fH1mCJcW](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/1290d272-6321-4ba2-88d0-21c1bb4f0bf4)
 
 
 ### UML: Class Diagram
-*to be replaced by the student*      
 ![devenv_YK2BFZfnA4](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/e1841a78-f802-4570-ab78-56f362c72a32)
 
 
 ## Testing
-*Just add a screen shot of the 9 features listed*
 
 ![VsDebugConsole_YIWhcJmfyz](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/b30d666f-ec0f-4ad8-a213-2e420b0a3da3)
 
