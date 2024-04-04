@@ -33,7 +33,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 
 ![App03](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/05c782b1-de4d-4dd6-aebb-d6021ba44ff5)
