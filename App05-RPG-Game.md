@@ -41,7 +41,13 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
+Version 1:
+
 ![brave_7tyrgkka3T](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/2c184349-4288-4628-82b7-2145a1a8b8b5)
+
+Version 2:
+
+![image](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/c80cd092-9489-4e17-965d-6a828a4945ed)
 
 
 ## Use Case Descriptions 
