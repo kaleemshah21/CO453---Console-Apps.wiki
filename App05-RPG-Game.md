@@ -54,10 +54,13 @@ Version 2:
 | Use Case          | Description                                                                                                         |
 |-------------------|---------------------------------------------------------------------------------------------------------------------|
 | Start Game        | When the user clicks start game, the game draws all the sprites and the event loop starts, this is the start of the game.                                                     |
-| Win               | When the player defeats all the enemies in the world, and is still alive, the player has won.                      |
+| Level 1        | level 1 or the game is drawn and started|
+| Level 2        | When the user kills all enemies on level 1, level 2 sprites are drawn and level 2 starts
+| Level 3        | When the user kills all enemies on level 2, level 3 sprites are drawn and level 3 starts                                                    |
+| Win               | When the player defeats all the enemies in level 3, and is still alive, the player has won.                      |
 | Lose              | When the player's health reaches 0, the player has lost.                                                            |
-| Game End          | When the player wins or loses, the appropriate text is displayed on screen (e.g., "You Win" or "You Lose") and the end screen is shown.                                        |
-| Restart Button    | When the player wins or loses and the end screen is shown, the restart button is also shown, which restarts the game.                                                         |
+| End Screen          | When the player wins or loses, the appropriate text is displayed on screen (e.g., "You Win" or "You Lose") and the end screen is shown.                                        |
+| Play again button    | When the player wins or loses and the end screen is shown, the play again button is also shown, which restarts the game.                                                         |
 | Player Health == 0| When the player gets hit by enemy bullets, the player's health reduces by 50%. If the player gets hit twice, they die. If the player comes into contact with the enemies, they immediately die. |
 | All Enemies Dead  | When the player shoots projectiles at the enemies and hits them, the enemies die. Once all enemies are dead, the condition is met.                                             |
 | Player Health > 0 | If the player's health is above 0, then they haven't lost, and the game still continues unless all enemies are dead.                                                           |
