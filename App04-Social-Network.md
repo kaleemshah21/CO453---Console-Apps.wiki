@@ -3,8 +3,6 @@
 This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to Facebook is purely coincidental!).  This App is based on the BlueJ book chapter 8 in version 5, there is no video of that chapter.  In BlueJ version 6 it is discussed in chapters 10 and 11.  
 
 
-![VsDebugConsole_DCUu5awPNo](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/7ef392b6-e039-4b0c-b784-18adc05b3c17)
-
 [There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)     
 Please read the BlueJ book for a deeper understanding of the concepts covered.
 ## Web Only Version
