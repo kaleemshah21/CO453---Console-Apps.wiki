@@ -44,23 +44,6 @@ The user can:-
 
 ## Testing
 
-![VsDebugConsole_YIWhcJmfyz](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/b30d666f-ec0f-4ad8-a213-2e420b0a3da3)
-
-![VsDebugConsole_ftq5OOqq1a](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/03156ff6-619f-4562-a1c5-b79a1bd8d988)
-
-![VsDebugConsole_C0hdanOR94](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/8dfc4e6b-463a-4d13-8035-386f3b07eaf9)
-
-![VsDebugConsole_A0xTl339y5](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/9e7255ac-1851-40a5-9a6f-d6467b36d189)
-
-![VsDebugConsole_a8T6CY7KNu](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/b51daf8f-78f3-4523-9f21-fd1d82ad3445)
-
-![VsDebugConsole_2rAWWa6Ihl](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/c05a0a93-2529-4d62-8ebf-a44825a4450f)
-
-![VsDebugConsole_8cFQR3HJTQ](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/8f48b021-d9e5-464a-b3dd-3a4d1c7e479c)
-
-![VsDebugConsole_n1LZULw4XR](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/537ad82a-2cb5-4885-a4be-104c7f9fab89)
-
-Testing v2:
 
 adding message post
 
