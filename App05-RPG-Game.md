@@ -19,6 +19,17 @@ You can start the game from scratch with a new MonogGame project (see the videos
 # General Game Requirements
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
+Proposed Features:
+-The player can move in all directions
+-There must be some sort of object that gets in the players way e.g. enemies and blocks
+-the player will have a health value which decreases if enemies hit the player
+-there must be at least 2 levels
+-the characters must be animated
+-each level should have a different theme / sprites
+-there must be fixed objects like blocks
+-the player must be able to shoot projectiles
+-the game must have sound effects
+
 The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
 
 ## Basic Features
