@@ -39,7 +39,11 @@ Proposed Features:
 
 -the game must have sound effects
 
-The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
+Brief overview of the game:
+
+
+In this thrilling game, players take on the role of a lone human survivor in a post-apocalyptic world overrun by zombies. Spanning three intense levels, the objective is to defeat all zombie enemies within each area to progress. With each level conquered, the challenges increase, demanding strategic combat and quick reflexes. Successfully clearing all three levels results in ultimate survival and victory over the relentless undead hordes.
+
 
 ## Basic Features
 1. The player can move a character around the screen to accomplish some objective.
