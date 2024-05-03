@@ -15,9 +15,6 @@ You can start the game from scratch with a new MonogGame project (see the videos
 [App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
    
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
-# General Game Requirements
-*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
 Proposed Features:
 
@@ -43,25 +40,6 @@ Brief overview of the game:
 
 
 In this thrilling game, players take on the role of a lone human survivor in a post-apocalyptic world overrun by zombies. Spanning three intense levels, the objective is to defeat all zombie enemies within each area to progress. With each level conquered, the challenges increase, demanding strategic combat and quick reflexes. Successfully clearing all three levels results in ultimate survival and victory over the relentless undead hordes.
-
-
-## Basic Features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-5. There should be graphical setting or background for the game.
-
-## Advanced Features
-6. The game contains fixed objects such as walls, trees, rocks.
-7. The game should contain collision detection between the player object and other objects
-8. Some of the moving characters are animated.
-9. The game contains projectiles
-10. The game can spawn enemies
-
-## Outstanding Features
-11. The game contains sound effects and music
-12. The game demonstrates outstanding game play
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
