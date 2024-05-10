@@ -8,12 +8,36 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
 
-## Basic Features (aprox. 45%)
-1. Output a heading and a introduction explaining the application
-2. Prompts the use to enter their weight and height.
-3. Calculates and displays their BMI value.
-    * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-6. Outputs the WHO (World Health Organisation) weight status as illustrated below
+**Features Included:**
+
+-output a heading and intro explaining the app
+
+-prompt the user to enter their weight and height
+
+-allows users a choice of imperial and metric units
+
+-weight in stones and pounds, height in feet and inches 
+
+-weight in Kilograms, height in metres
+
+-calculates and displays the users BMI Value
+
+-Outputs the WHO (World Health Organisation) weight status
+
+-code added to choose between different apps
+
+-displays the BAME message to explain extra risks
+
+-error checking/messages for invalid entries
+
+-a mobile phone / web version of the application
+
+
+7. Add code to your project so that the use can choose between App01 and App02
+8. Displays a message explaining to BAME groups their extra risks.
+9. Outputs error message when an invalid number is entered
+10. Outputs an error message when an invalid choice is entered
+
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
@@ -24,17 +48,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class II | 35.0 - 39.9 |
 | Obese Class III | >= 40.0 |
 
-## Advanced Features (75%)
-4. Allows users a choice of imperial units or metric units        
-**Imperial Units:** weight in stones and pounds, height in feet and inches    
-**Metric Units:** weight in Kilograms, height in metres
-5. Calculates and displays their BMI value in imperial or metric.
-    * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-    * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
-7. Add code to your project so that the use can choose between App01 and App02
-8. Displays a message explaining to BAME groups their extra risks.
-9. Outputs error message when an invalid number is entered
-10. Outputs an error message when an invalid choice is entered
 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
