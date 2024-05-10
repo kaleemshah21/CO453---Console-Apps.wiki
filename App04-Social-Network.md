@@ -5,12 +5,19 @@ This application is a version of a system that will allow the users to post mess
 
 The features I have implemented are:
 -the user can add message and photo posts
+
 -display all posts
+
 -uses inheritance
+
 -display all posts in time order
+
 -display all posts by a specified author
+
 -remove a post by id
+
 -like and unlike a specified post
+
 -add comments to a specified post
 
 ## Design
