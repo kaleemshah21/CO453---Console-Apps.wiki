@@ -1,20 +1,17 @@
 # App03: Student Marks
 ## Description
 The first version of this application will allow a tutor to enter a single mark of each of a list of students and it will convert that mark into a grade.  The application will then be able to calculate simple statistics and also calculate and display a student grade profile.
-## Basic Features
-1. Output and display an application heading
-2. Input a single mark for each of at least 10 students
-3. Display a list of the students together with their mark and their grade
-## Advanced Features
-4. Calculate and display the mean mark, the minimum mark and the maximum mark
-5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
-## Outstanding Features
-6. A Mobile phone version of the App which can save, open and edit the student and their marks
-7. Add code to display the student grades as a pie chart.
 
-[Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
+This application will allow a tutor to enter a mark for each of a list of students, it will convert that mark into a grade, calculate statistics, grade profiles and display these statistics.
 
-[Adding a Google Chart to the Web Version](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
+The features inluded:
+-output and display an application heading
+-input a single mark for each of at least 10 students
+-display a list of students together with their mark and grade
+-calculate statistics like mean mark, min mark
+-calculate and display a grade profile
+
+
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
