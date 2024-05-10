@@ -1,7 +1,7 @@
 # Game Description
 
 
-Proposed Features:
+**Proposed Features:**
 
 -The player can move in all directions
 
