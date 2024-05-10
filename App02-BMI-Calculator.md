@@ -33,12 +33,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 -a mobile phone / web version of the application
 
 
-7. Add code to your project so that the use can choose between App01 and App02
-8. Displays a message explaining to BAME groups their extra risks.
-9. Outputs error message when an invalid number is entered
-10. Outputs an error message when an invalid choice is entered
-
-
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
 | Underweight | < 18.50 |
@@ -50,10 +44,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
-
-## Outstanding Features (85%)
-11. A Mobile Phone App version of the calculator or
-12. Adding adjustments for BAME, and Children
 
 ## Design
 ### UML Activity Diagram
