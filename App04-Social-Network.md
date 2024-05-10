@@ -3,7 +3,8 @@
 
 This application is a version of a system that will allow the users to post messages and photos that other users can view, like, comment and interact with
 
-The features I have implemented are:
+**The features I have implemented are:**
+
 -the user can add message and photo posts
 
 -display all posts
