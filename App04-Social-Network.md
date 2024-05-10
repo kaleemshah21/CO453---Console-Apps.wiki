@@ -1,24 +1,18 @@
 # App04: Social Network - Inheritance
 ## Description
-This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to Facebook is purely coincidental!).  This App is based on the BlueJ book chapter 8 in version 5, there is no video of that chapter.  In BlueJ version 6 it is discussed in chapters 10 and 11.  
 
+This application is a version of a system that will allow the users to post messages and photos that other users can view, like, comment and interact with
 
-[There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)     
-Please read the BlueJ book for a deeper understanding of the concepts covered.
+The features I have implemented are:
+-the user can add message and photo posts
+-display all posts
+-uses inheritance
+-display all posts in time order
+-display all posts by a specified author
+-remove a post by id
+-like and unlike a specified post
+-add comments to a specified post
 
-The user can:-
-1. Add a message Post to the list of posts.
-2. Add a photo or image Post to the list of posts.
-3. Display all the posts with likes
-4. Use inheritance for all posts
-## Advanced Features
-5. Display all the posts of a particular author
-6. Remove a particular post.
-7. Add comments to a particular post.
-8. Like and unlike a particular post.
-## Outstanding Features
-9. Web Version or Web Front End
-10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram 
  
