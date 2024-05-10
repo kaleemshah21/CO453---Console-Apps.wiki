@@ -76,9 +76,6 @@ Version 2:
 
 ![Game class diagram](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/7bc2cf10-f7f0-458f-8afd-359a172ab024)
 
-## Game Class Diagram 
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
-
 # Game Testing
 
 ## Screen Shots
