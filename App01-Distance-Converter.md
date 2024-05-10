@@ -3,7 +3,7 @@
 
 This App allows the user to convert distances measured in one unit to distance in another unit, for example it will convert the distance measured in miles to the same distance in meters
 
-Features Include:
+**Features Include:**
 
 Output a heading with the name of the application and programmers
 
