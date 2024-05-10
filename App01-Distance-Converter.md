@@ -1,6 +1,6 @@
 # App01: Distance Converter
 ## Description
-TODO: 4 MORE SCREENSHOTS OF DISTANCE CONVERTER CONSOLE AND WEB APP VERSION
+TODO: 4 MORE SCREENSHOTS OF DISTANCE CONVERTER CONSOLE AND WEB APP VERSION AND VALID BLACKBOX TEST SCREENSHOTS
 
 This App allows the user to convert distances measured in one unit to distance in another unit, for example it will convert the distance measured in miles to the same distance in meters
 
