@@ -57,7 +57,12 @@ Version 2:
 | Player Health > 0 | If the player's health is above 0, then they haven't lost, and the game still continues unless all enemies are dead.                                                           |
 
 
-## Game Class Diagram 
+## Game Class Diagram Initial
+
+![image](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/56f1b25d-b18d-41e8-91c3-67c437be391a)
+
+
+## Game Class Diagram Final
 
 ![Game class diagram](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/7bc2cf10-f7f0-458f-8afd-359a172ab024)
 
