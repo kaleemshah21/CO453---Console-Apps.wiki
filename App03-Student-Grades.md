@@ -4,11 +4,15 @@ The first version of this application will allow a tutor to enter a single mark 
 
 This application will allow a tutor to enter a mark for each of a list of students, it will convert that mark into a grade, calculate statistics, grade profiles and display these statistics.
 
-The features inluded:
+The features included:
 -output and display an application heading
+
 -input a single mark for each of at least 10 students
+
 -display a list of students together with their mark and grade
+
 -calculate statistics like mean mark, min mark
+
 -calculate and display a grade profile
 
 
