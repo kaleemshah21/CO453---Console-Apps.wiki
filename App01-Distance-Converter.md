@@ -27,7 +27,6 @@ A Mobile Phone App version of the distance converter
 
 ## UML Design
 ### Activity Diagram
-![brave_txSdZo0Tv5](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/be4ead69-0745-4baf-a9aa-ea77e7dfc70d)
 
 ![brave_Us2jneHf0w](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/6e3792f8-23b6-4ddf-a4d5-29ec5e54e217)
 
