@@ -1,5 +1,4 @@
 # Game Description
-TODO: INITIAL CLASS DIAGRAM, SO JUST BRIEF INITIAL THOUGHTS
 
 **Proposed Features:**
 
