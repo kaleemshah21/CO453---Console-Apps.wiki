@@ -104,7 +104,7 @@ https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/f05a0468-95
 
 # Evaluation
 
-all in all, I have met all the requirements that were initially set, I am incredibly happy with the animations and sprites used as well as the enemy behavior, however if I was given an opportunity to do it again with more time, I would have liked to add procedural generation to ensure that the enemies and map was different each time to give a fresh feel to each attempt, I would also have liked to implement powerups and upgrades to make the game a bit more fun. Another feature I would have liked to add is different types of enemies with different attributes e.g. different speed and health to make the game more enticing. I would also like to add boss battles to make the game last a bit longer.
+all in all, I have met all the requirements that were initially set, I am incredibly happy with the animations and sprites used as well as the enemy behavior, however if I was given an opportunity to do it again with more time, I would have liked to add procedural generation to ensure that the enemies and map was different each time to give a fresh feel to each attempt, I would also have liked to implement powerups and upgrades to make the game a bit more fun. Another feature I would have liked to add is different types of enemies with different attributes e.g. different speed and health to make the game more enticing. I would also like to add boss battles to make the game last a bit longer and the final feature I would like to add is a minimap in order for players to see where the enemies are.
 
 
 
