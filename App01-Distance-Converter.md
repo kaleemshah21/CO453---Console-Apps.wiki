@@ -55,11 +55,23 @@ Screen shots showing that the outstanding features are working
 
 ![Screen Shot](https://github.com/kaleemshah21/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test-Screenshot04.jpg)
 
+
+
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
 ![Unit Testing](https://github.com/kaleemshah21/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test-Screenshot-VSTest.jpg)
+
+![chrome_I56VVoAmtS](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/5072e3df-cf5f-4d4b-9016-a9ba9d031a37)
+
+![chrome_Gsr9sOQjy6](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/0a72b0bf-66d7-4d19-ac04-1fbe87d9ab4f)
+
+![chrome_p0FqFy24Qv](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/4858b256-0e2c-4128-8a1c-88639117ab00)
+
+![chrome_XplfwpCsOa](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/75161f10-18cc-42db-bdf5-253e22c40c25)
+
+![chrome_93VfhyJNKG](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/5b51bc08-5f86-465e-ba64-c51e3bcfbaf3)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
