@@ -151,7 +151,7 @@ the tests below are to 2dp because my calculator calculates more accurately, e.g
 | 24          | Underweight   | Stones: 6, Pounds: 6, Feet: 5, Inches: 3 | 15.94 | 15.94         | OK        |
 
 
-the unit tests below are the same tests as the above 24 blackbox tests which can be seen in the code
+the unit tests below are the same tests as the above 24 blackbox tests which can be seen in the code, under testprojects1 folder
 
 ![Screenshot 2024-02-13 141903](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/75f5e6a3-a8b7-4583-abbc-41c4757c4357)
 
