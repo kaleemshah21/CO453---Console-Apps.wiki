@@ -162,6 +162,7 @@ the tests below are to 2dp because my calculator calculates more accurately, e.g
 | 02      | Weight too High       |weight = 101 stone      | Error message and retry     | Error message and retry         | OK       |
 | 03      | Height too low       | height = 0.4m        | Error message and retry     | Error message and retry       | OK       |
 | 04      | Height too high          | height = 100ft       | Error message and retry     | Error message and retry       | OK       |
+| 05     | invaid unit choice entered          | input = 4       | Error message and retry     | Error message and retry       | OK       |
 
 ![VsDebugConsole_hYTmUTmn4a](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/9fddeea9-0eca-4ed5-a742-b867752f8b08)
 
@@ -171,6 +172,7 @@ the tests below are to 2dp because my calculator calculates more accurately, e.g
 
 ![VsDebugConsole_bjTcnvEtY7](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/96d5c254-5425-46e3-84c8-f2af70bba2ea)
 
+![VsDebugConsole_Hvm6IZRyRK](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/76ef9e86-c03c-4269-916e-e51ae9142b27)
 
 
 ## Evaluation
