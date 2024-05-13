@@ -163,6 +163,15 @@ the tests below are to 2dp because my calculator calculates more accurately, e.g
 | 03      | Height too low       | height = 0.4m        | Error message and retry     | Error message and retry       | OK       |
 | 04      | Height too high          | height = 100ft       | Error message and retry     | Error message and retry       | OK       |
 
+![VsDebugConsole_hYTmUTmn4a](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/9fddeea9-0eca-4ed5-a742-b867752f8b08)
+
+![VsDebugConsole_aEhr421fwp](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/a13bbba5-925c-4e4d-b3b4-43fc206cbf66)
+
+![VsDebugConsole_AXRbEYhtQs](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/01a4c974-4ca2-4bc7-a771-c8f39803ea00)
+
+![VsDebugConsole_bjTcnvEtY7](https://github.com/kaleemshah21/CO453---Console-Apps/assets/80137233/96d5c254-5425-46e3-84c8-f2af70bba2ea)
+
+
 
 ## Evaluation
 To conclude, the criteria that were initially set were met to a good standard, if I was given more time I would add the following features to improve upon the application: I would like to add graphical visualisation to help the users track their progress, I would also like to allow the users to define custom BMI categories to help meet their specific health guidelines and make the application more personalised. Goal setting would also be a great feature to allow users to enter their goals and keep track, I would also like to add profiles for different users and a saving feature to save their measurements over time to again track their performance. The final feature I would add is real time calculation on the web app so that if the user types part of a number it calculates as they type.
